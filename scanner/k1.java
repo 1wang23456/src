@@ -1,6 +1,5 @@
-package kaishi;
+package scanner;
 
-import java.sql.SQLOutput;
 import java.util.Scanner;
 
 public class k1 {

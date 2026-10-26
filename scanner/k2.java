@@ -1,4 +1,4 @@
-package kaishi;
+package scanner;
 
 import java.util.Scanner;
 

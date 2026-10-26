@@ -1,4 +1,4 @@
-package kaishi;
+package scanner;
 
 public class k5 {
     public static void main(String[] args) {

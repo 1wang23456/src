@@ -1,6 +1,6 @@
 package method;
 
-public class k7 {
+public class m1 {
     public static void main(String[] args) {
 
       int sum=   add(1,2);
